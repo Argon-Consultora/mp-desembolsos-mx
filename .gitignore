@@ -1,0 +1,29 @@
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+*.pem
+
+# Dependencias y entornos
+node_modules/
+__pycache__/
+.venv/
+venv/
+
+# Cachés de herramientas
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Artefactos de build (sdist/wheel)
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# IDE / SO
+.DS_Store
+.idea/
+.vscode/
