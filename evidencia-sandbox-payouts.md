@@ -53,7 +53,7 @@ curl -sS -X POST 'https://api.mercadopago.com/v1/payouts' \
     {
       "type": "account",
       "description": "Transferencia cuenta de prueba",
-      "account": { "email": "<EMAIL_CUENTA_PRUEBA>" },
+      "account": { "email": "test_user_2905808109355835663@testuser.com" },
       "amount": { "currency": "MXN", "value": 10.0 },
       "external_reference": "980002"
     }
